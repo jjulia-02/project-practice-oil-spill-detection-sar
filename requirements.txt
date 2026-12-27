@@ -1,0 +1,7 @@
+keras>=3.16.0
+tensorflow>=2.22.0
+huggingface-hub>=2.8.0
+kagglehub>=1.0.4
+numpy>=2.5.0
+matplotlib>=3.11.0
+pillow>=13.0.0
